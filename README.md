@@ -1,7 +1,8 @@
 # Quando o texto ajuda a estimar *story points*?
 
 Código, dados e resultados do Trabalho de Conclusão de Curso de Lucas Alkmim Barros
-(Ciência da Computação, PUC Minas), orientado por Humberto Torres Marques Neto.
+(Ciência da Computação, PUC Minas), orientado por Humberto Torres Marques Neto. O artigo
+está em [`artigo.pdf`](artigo.pdf).
 
 O trabalho compara um modelo de texto (TF-IDF + SVR linear) com a mediana do
 histórico da equipe em três bases: as duas públicas da área (Deep-SE e TAWOS) e uma
@@ -11,6 +12,7 @@ zero" com LLMs, para equipes sem histórico, e reúne os resultados num protóti
 ## Estrutura
 
 ```
+artigo.pdf       o artigo do TCC
 src/             experimentos e análises (um script por tabela ou teste)
 software/        protótipo: página que sugere story points
 base_sintetica/  base construída (RoomBook): histórias, pontos, votos e prompts
